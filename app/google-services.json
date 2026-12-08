@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "113539912059",
+    "project_id": "test-ce031",
+    "storage_bucket": "test-ce031.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113539912059:android:c5c314f2ff1f2464e8edde",
+        "android_client_info": {
+          "package_name": "com.bdzilnik.crm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZgSXflHZdAREnI6Qyzj67MuwO5AluPjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
